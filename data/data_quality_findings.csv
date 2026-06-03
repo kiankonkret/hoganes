@@ -1,0 +1,6 @@
+område,nivå,observation
+filer,info,57 unika Excel-filer identifierades efter rekursiv uppackning.
+filer,info,"{'matsvinn': 21, 'portioner': 19, 'inköp': 12, 'meny': 2, 'näring': 2, 'övrigt': 1}"
+portioner,medium,120 blad/rader gav tolkningsanmärkningar vid portionsinläsning.
+matsvinn,high,104 veckor har svinn i kg men noll saknade serverade portioner i svinnbladet. Därför används även beställda portioner och separat lunchdata.
+inköp,info,"133 inköpsrader har negativa kronor, vilket sannolikt är krediter/returer och påverkar nettosummor."
